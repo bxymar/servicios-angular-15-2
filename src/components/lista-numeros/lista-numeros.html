@@ -1,5 +1,11 @@
+<!-- Dar estilos usando tailwind a esta plantilla -->
+<h2>Usando Servicio de Angular</h2>
 <ul>
     @for (numero of gestionNumerosServicio.numeros; track $index) {
         <li>{{numero}}</li>
     }
 </ul>
+<div>
+    <button (click)="gestionNumerosServicio.agregarNumeroInicio()" class="p-1 bg-zinc-200 rounded-2xl cursor-pointer my-1">Agregar un numero (25)</button>
+    <button (click)="gestionNumerosServicio.eliminarUltimoNumero()" class="p-1 bg-zinc-200 rounded-2xl cursor-pointer my-1">Eliminar el ultimo número</button>
+</div>
